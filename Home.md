@@ -1,4 +1,4 @@
 # Home
 
 * CoE
-* project-7
+* Project-7 minutes
