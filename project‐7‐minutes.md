@@ -4,6 +4,23 @@
 * [Big Blue Button](https://webconf.fz-juelich.de/b/koh-oot-ceg-iyb)
 * ZOOM
 
+## 2023-08-01
+
+* Raw data (CT/MRT)
+  - filter: smoothing vessel surfaces
+  - CFD appropriate geometries
+
+* End points capturing
+  - Gaussian filter + foorprint size control
+  - Toolkits `skimage.morphology`, `skimage.filters`
+
+* Boundary condition
+  - Outflow BC: constant pressure, fixed volume flow rate
+  - Still open questions <- need to study
+
+* TODO
+  - Workflow using `meshcut` (cross-section at end points)
+
 ## 2023-07-25
 
 * Geometry manipulation
