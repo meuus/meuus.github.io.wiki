@@ -7,7 +7,8 @@
 ## 2023-08-01
 
 * Raw data (CT/MRT)
-  - filter: smoothing vessel surfaces
+  - ANN: tract major/all/selected blood vessels
+  - Filter to smoothen vessel surfaces
   - CFD appropriate geometries
 
 * End points capturing
